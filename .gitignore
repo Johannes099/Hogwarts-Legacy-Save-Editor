@@ -1,0 +1,6 @@
+/target
+# Niemals echte Spielstände einchecken
+*.sav
+*.db
+*.sqlite
+/target-win
